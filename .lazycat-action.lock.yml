@@ -6,7 +6,7 @@ source:
     revision: ba107b303fd5e539f0a7fadb72e378f5bde28f13
     tag: v1.0.3
 fingerprint: sha256:6213f0f6dc2b9287f7ad71d5e28880f16dbb47fcf5fb03e400f6d8c7a90a9fca
-status: packaged
+status: submitted
 images:
     - id: octop
       source_ref: ghcr.io/tencentcloud/octop:1.0.3@sha256:fd191af7427254db6caea9444bd4ab94897426fb4c0db9b553cfbabd2488b355
@@ -303,3 +303,17 @@ reviews:
       created_at: 2026-12-04T07:41:56.116Z
       submitted_at: 2026-12-04T07:41:56.265594614Z
       checked_at: 2026-12-07T16:02:25.945156709Z
+    - id: 26275
+      source:
+        kind: git
+        version: 1.0.3
+        ref: refs/tags/v1.0.3
+        revision: ba107b303fd5e539f0a7fadb72e378f5bde28f13
+        tag: v1.0.3
+      fingerprint: sha256:6213f0f6dc2b9287f7ad71d5e28880f16dbb47fcf5fb03e400f6d8c7a90a9fca
+      application_version: 1.0.4
+      lpk_sha256: 6a6624b11e572cbccf1f514b08cf1bdcb8f0c9e0d530f0e038ae7edd93f3ce6e
+      status: waiting
+      created_at: 2026-12-25T11:53:42.581Z
+      submitted_at: 2026-12-25T11:53:42.740451383Z
+      checked_at: 2026-12-25T11:53:42.740452197Z
